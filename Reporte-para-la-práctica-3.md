@@ -17,3 +17,5 @@ Dentro de la función `rotacion(var a, var b)`, se suma 0.006 a t, la razón de 
 # Conclusiones
 
 El movimiento rotacional está presente en la naturaleza con una frecuencia bastante alta, por lo que estudiar su funcionamiento clave y entender más fenómenos físicos nos ayuda a plasmar mejor las ideas que uno quiera expresar y que además estas tengan una aproximación leal a la vida real, mostrando comportamientos físicos correctos y ofreciendo una experiencia divertida a partir de lo que se transmite.
+
+[LINK PARA ACCEDER AL VÍDEO CON LA DEMOSTRACIÓN DEL PROGRAMA](https://www.youtube.com/watch?v=1yrA3Z_24H0)
